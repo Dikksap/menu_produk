@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="80 60 640 480" width="800" height="600" role="img" aria-label="Ilustrasi cokelat panas dengan marshmallow">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2=".35" y2="1">
+      <stop offset="0" stop-color="#fdf7ee"/>
+      <stop offset="1" stop-color="#eeddca"/>
+    </linearGradient>
+    <linearGradient id="mug" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fffdf9"/>
+      <stop offset=".6" stop-color="#f5e9db"/>
+      <stop offset="1" stop-color="#e3d1bd"/>
+    </linearGradient>
+    <linearGradient id="choco" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8a4f26"/>
+      <stop offset="1" stop-color="#5a2d12"/>
+    </linearGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="650" cy="136" r="130" fill="#e5c4a1" opacity=".5"/>
+  <circle cx="138" cy="470" r="146" fill="#e7d4bb" opacity=".5"/>
+  <circle cx="400" cy="320" r="212" fill="#fff" opacity=".28"/>
+
+  <ellipse cx="400" cy="486" rx="176" ry="30" fill="#a8764c" opacity=".2" filter="url(#soft)"/>
+
+  <ellipse cx="400" cy="452" rx="164" ry="40" fill="#f8efe3"/>
+  <ellipse cx="400" cy="446" rx="164" ry="40" fill="#fffdf9"/>
+  <ellipse cx="400" cy="446" rx="126" ry="28" fill="#f4e8d9"/>
+
+  <path d="M470 300c52-8 72 12 70 40-2 28-30 44-62 32" fill="none" stroke="#f2e5d6" stroke-width="24" stroke-linecap="round"/>
+  <path d="M470 300c52-8 72 12 70 40-2 28-30 44-62 32" fill="none" stroke="#e2d1bd" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+
+  <path d="M312 288 L324 404 Q330 440 366 440 L434 440 Q470 440 476 404 L488 288 Z" fill="url(#mug)"/>
+  <path d="M312 288 L324 404 Q330 440 366 440 L434 440 Q470 440 476 404 L488 288 Z" fill="none" stroke="#e5d3bf" stroke-width="2.5"/>
+
+  <ellipse cx="400" cy="288" rx="88" ry="24" fill="#fffaf3"/>
+  <ellipse cx="400" cy="290" rx="78" ry="19" fill="url(#choco)"/>
+
+  <g>
+    <rect x="356" y="278" width="34" height="30" rx="9" fill="#fffaf1"/>
+    <rect x="392" y="270" width="32" height="30" rx="9" fill="#fdf3e4"/>
+    <rect x="418" y="286" width="30" height="26" rx="8" fill="#fffaf1"/>
+    <rect x="356" y="278" width="34" height="10" rx="5" fill="#fff" opacity=".85"/>
+    <rect x="392" y="270" width="32" height="9" rx="4" fill="#fff" opacity=".85"/>
+  </g>
+
+  <g fill="#6b3a1a" opacity=".55">
+    <circle cx="368" cy="296" r="2.6"/>
+    <circle cx="430" cy="294" r="2.2"/>
+    <circle cx="404" cy="302" r="2"/>
+    <circle cx="388" cy="286" r="1.8"/>
+  </g>
+
+  <g stroke="#d9c3a8" stroke-width="6" stroke-linecap="round" fill="none" opacity=".55">
+    <path d="M352 236c-10-16 8-24 0-42"/>
+    <path d="M400 226c-10-16 8-24 0-42"/>
+    <path d="M448 236c-10-16 8-24 0-42"/>
+  </g>
+
+  <g fill="#8a5a2c">
+    <ellipse cx="232" cy="436" rx="16" ry="11" transform="rotate(-20 232 436)"/>
+    <ellipse cx="586" cy="440" rx="14" ry="10" transform="rotate(24 586 440)"/>
+  </g>
+  <g fill="none" stroke="#3a2210" stroke-width="2.2" stroke-linecap="round" opacity=".7">
+    <path d="M225 431c6 4 9 7 15 9"/>
+    <path d="M580 435c5 3 9 6 14 8"/>
+  </g>
+
+  <g fill="#b98a5f" opacity=".3">
+    <circle cx="196" cy="238" r="5"/>
+    <circle cx="614" cy="252" r="4"/>
+    <circle cx="626" cy="474" r="6"/>
+  </g>
+</svg>

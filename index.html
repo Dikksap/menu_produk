@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Senja — Buku Menu</title>
+  <meta name="description" content="Buku menu Senja Coffee & Eatery. Jelajahi kopi, non-kopi, makanan, camilan, dan dessert lengkap dengan harga dan kategori.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#katalog">Lewati ke katalog</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Senja, kembali ke atas">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="32" height="32" fill="none">
+            <path d="M8 13h14v6.5A6.5 6.5 0 0 1 15.5 26h-1A6.5 6.5 0 0 1 8 19.5V13Z" fill="currentColor"/>
+            <path d="M22 14.5h1.5a3.5 3.5 0 1 1 0 7H22" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <path d="M12 9.5c0-1.5 1.5-1.7 1.5-3.2M16.5 9.5c0-1.5 1.5-1.7 1.5-3.2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>Senja</strong>
+          <small>Coffee &amp; Eatery</small>
+        </span>
+      </a>
+
+      <nav class="header-nav" aria-label="Navigasi utama">
+        <a href="#katalog">Menu</a>
+        <a href="#tentang">Tentang</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Ganti tema terang atau gelap" aria-pressed="false">
+          <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4.2" fill="currentColor"/>
+            <g stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+              <path d="M12 2.5v2.2M12 19.3v2.2M4.4 4.4l1.6 1.6M18 18l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.4 19.6 6 18M18 6l1.6-1.6"/>
+            </g>
+          </svg>
+          <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.4 8.4 0 1 0 10.2 10.2Z" fill="currentColor"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <span class="pill"><span class="pill-dot" aria-hidden="true"></span> Buka hari ini · 08.00–22.00</span>
+          <h1>Menu pilihan,<br>dibuat <em>sepenuh hati</em>.</h1>
+          <p class="lead">Dari espresso pagi sampai camilan sore — temukan menu favoritmu dari pilihan yang kami racik segar setiap hari.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#katalog">
+              Jelajahi menu
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6.5 18.5 12 13 17.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <button class="btn btn-ghost" id="surpriseBtn" type="button">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.1 4.6 5 .5-3.8 3.4 1.1 4.9L12 14.5 7.6 16.9l1.1-4.9L4.9 8.6l5-.5L12 3.5Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+              Pilihkan untukku
+            </button>
+          </div>
+          <dl class="hero-stats">
+            <div><dt id="statMenu">—</dt><dd>menu pilihan</dd></div>
+            <div><dt id="statRating">—</dt><dd>rating rata-rata</dd></div>
+            <div><dt id="statKategori">—</dt><dd>kategori</dd></div>
+          </dl>
+        </div>
+
+        <div class="hero-art">
+          <div class="hero-photo">
+            <img id="heroImg" src="img/es-kopi-susu-gula-aren.svg" alt="Es kopi susu gula aren" width="800" height="600">
+            <span class="hero-tag" id="heroTag">Best Seller</span>
+          </div>
+          <div class="float-card float-card--rating">
+            <span class="float-stars" aria-hidden="true">★★★★★</span>
+            <strong id="floatRating">4.9</strong>
+            <small id="floatUlasan">328 ulasan</small>
+          </div>
+          <div class="float-card float-card--price">
+            <small id="floatNama">Es Kopi Susu</small>
+            <strong id="floatHarga">Rp 24.000</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalog wrap" id="katalog" aria-labelledby="katalogTitle">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Buku Menu</p>
+          <h2 id="katalogTitle">Semua menu</h2>
+        </div>
+        <p class="section-note">Harga sudah termasuk pajak.</p>
+      </div>
+
+      <div class="filters">
+        <div class="search-field">
+          <svg class="icon search-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/>
+            <path d="m16 16 4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+          <input id="search" type="search" placeholder="Cari menu, mis. matcha…" autocomplete="off" aria-label="Cari menu">
+          <button class="search-clear" id="searchClear" type="button" aria-label="Hapus pencarian" hidden>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+
+        <div class="sort-field">
+          <label for="sort">Urutkan</label>
+          <div class="select-wrap">
+            <select id="sort">
+              <option value="rekomendasi">Rekomendasi</option>
+              <option value="termurah">Harga terendah</option>
+              <option value="termahal">Harga tertinggi</option>
+              <option value="rating">Rating tertinggi</option>
+              <option value="nama">Nama A–Z</option>
+            </select>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+        </div>
+      </div>
+
+      <div class="chips" id="chips" role="tablist" aria-label="Filter kategori"></div>
+
+      <p class="result-info" id="resultInfo" aria-live="polite"></p>
+      <div class="grid" id="grid" aria-busy="true"></div>
+
+      <div class="state-panel" id="emptyState" hidden>
+        <div class="state-icon" aria-hidden="true">🍽️</div>
+        <h3>Menu tidak ditemukan</h3>
+        <p>Coba kata kunci lain atau lihat semua kategori.</p>
+        <button class="btn btn-ghost" id="resetFilter" type="button">Reset filter</button>
+      </div>
+
+      <div class="state-panel" id="errorState" hidden>
+        <div class="state-icon" aria-hidden="true">⚡</div>
+        <h3>Data menu gagal dimuat</h3>
+        <p>Browser memblokir pembacaan <code>data/produk.json</code> saat file dibuka langsung. Jalankan lewat server lokal:</p>
+        <pre><code>python3 -m http.server 8000</code></pre>
+        <p>lalu buka <code>http://localhost:8000</code>.</p>
+        <button class="btn btn-ghost" id="retryBtn" type="button">Coba lagi</button>
+      </div>
+    </section>
+
+    <section class="about wrap" id="tentang">
+      <div class="about-card">
+        <div>
+          <p class="eyebrow">Tentang kami</p>
+          <h2>Dimasak pagi, disajikan hangat.</h2>
+          <p>Senja bermula dari satu mesin espresso dan tiga kursi kayu. Kini kami meracik menu yang sama setiap hari: bahan segar dari pasar lokal, resep rumahan, dan kopi yang disangrai sendiri.</p>
+        </div>
+        <ul class="about-list">
+          <li><span aria-hidden="true">🌱</span><div><strong>Bahan segar</strong><small>Belanja setiap pagi dari petani lokal</small></div></li>
+          <li><span aria-hidden="true">☕</span><div><strong>Roastery sendiri</strong><small>House blend disangrai tiap minggu</small></div></li>
+          <li><span aria-hidden="true">⏱️</span><div><strong>Tanpa antre lama</strong><small>Pesanan siap dalam 10–15 menit</small></div></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="kontak">
+    <div class="wrap footer-grid">
+      <div>
+        <a class="brand brand--footer" href="#top">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" width="32" height="32" fill="none">
+              <path d="M8 13h14v6.5A6.5 6.5 0 0 1 15.5 26h-1A6.5 6.5 0 0 1 8 19.5V13Z" fill="currentColor"/>
+              <path d="M22 14.5h1.5a3.5 3.5 0 1 1 0 7H22" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <path d="M12 9.5c0-1.5 1.5-1.7 1.5-3.2M16.5 9.5c0-1.5 1.5-1.7 1.5-3.2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="brand-text"><strong>Senja</strong><small>Coffee &amp; Eatery</small></span>
+        </a>
+        <p class="footer-tagline">Kopi hangat, cerita panjang.</p>
+      </div>
+      <div>
+        <h3>Kunjungi</h3>
+        <p>Jl. Cendana No. 18<br>Bandung, Jawa Barat</p>
+      </div>
+      <div>
+        <h3>Jam buka</h3>
+        <p>Senin – Minggu<br>08.00 – 22.00 WIB</p>
+      </div>
+      <div>
+        <h3>Kontak</h3>
+        <p><a href="tel:+6281234567890">+62 812 3456 7890</a><br><a href="mailto:halo@senja.id">halo@senja.id</a></p>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <p>© <span id="tahun">2026</span> Senja Coffee &amp; Eatery. Dibuat dengan HTML, CSS, dan JavaScript.</p>
+      <p>Data menu: <code>data/produk.json</code></p>
+    </div>
+  </footer>
+
+  <!-- Detail produk -->
+  <div class="modal" id="modal" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-describedby="modalDesc">
+      <button class="modal-close" id="modalClose" type="button" aria-label="Tutup detail menu">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+      </button>
+      <div class="modal-media">
+        <img id="modalImg" src="" alt="" width="800" height="600">
+        <span class="badge" id="modalBadge" hidden></span>
+      </div>
+      <div class="modal-body">
+        <p class="card-kicker" id="modalKategori">Kopi</p>
+        <h2 id="modalTitle">Nama menu</h2>
+        <div class="rating-row">
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <strong id="modalRating">4.9</strong>
+          <span id="modalUlasan">328 ulasan</span>
+          <span class="dot-sep" aria-hidden="true">·</span>
+          <span id="modalTerjual">1.240 terjual</span>
+        </div>
+        <p class="modal-desc" id="modalDesc">Deskripsi</p>
+        <ul class="modal-detail" id="modalDetail"></ul>
+        <div class="modal-options" id="modalOptions" hidden>
+          <p class="options-label">Varian tersedia</p>
+          <div class="option-chips" id="optionChips"></div>
+        </div>
+        <div class="modal-foot">
+          <div class="modal-price">
+            <small>Harga</small>
+            <strong id="modalHarga">Rp 0</strong>
+          </div>
+          <p class="modal-note">Harga sudah termasuk pajak. Tanyakan ketersediaan ke kasir kami.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>

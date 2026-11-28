@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="80 60 640 480" width="800" height="600" role="img" aria-label="Ilustrasi ayam geprek sambal matah">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2=".35" y2="1">
+      <stop offset="0" stop-color="#fdf7ee"/>
+      <stop offset="1" stop-color="#efdfc9"/>
+    </linearGradient>
+    <linearGradient id="plate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffdf9"/>
+      <stop offset="1" stop-color="#f0e4d4"/>
+    </linearGradient>
+    <linearGradient id="crispy" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e8b25f"/>
+      <stop offset="1" stop-color="#bd7a2c"/>
+    </linearGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="652" cy="128" r="128" fill="#e8c9a4" opacity=".5"/>
+  <circle cx="140" cy="472" r="150" fill="#e7d4bb" opacity=".5"/>
+
+  <ellipse cx="400" cy="366" rx="252" ry="150" fill="#a8764c" opacity=".2" filter="url(#soft)"/>
+  <ellipse cx="400" cy="330" rx="250" ry="150" fill="url(#plate)"/>
+  <ellipse cx="400" cy="330" rx="250" ry="150" fill="none" stroke="#e9dbc9" stroke-width="3"/>
+  <ellipse cx="400" cy="330" rx="196" ry="112" fill="#f8f0e4"/>
+
+  <path d="M262 348c-6-30 22-58 62-66 42-9 80 2 96 24 12 18 4 42-18 56-26 17-64 21-98 12-28-7-40-16-42-26Z" fill="#fdfaf2"/>
+  <g stroke="#e6dcc8" stroke-width="2.2" stroke-linecap="round" opacity=".8">
+    <path d="M300 330c10-4 20-5 28-3"/>
+    <path d="M336 314c10-2 18-1 26 2"/>
+    <path d="M318 350c10-2 18-1 26 2"/>
+    <path d="M356 336c8-1 15 0 20 3"/>
+  </g>
+
+  <g>
+    <path d="M420 300c14-30 48-44 80-32 30 11 44 44 30 68-10 18-32 26-54 24-30-2-50-18-56-38-3-8-2-15 0-22Z" fill="url(#crispy)"/>
+    <path d="M432 296c16-16 40-22 60-14" stroke="#f0c47c" stroke-width="7" stroke-linecap="round" fill="none" opacity=".8"/>
+    <g fill="#a5651d" opacity=".65">
+      <circle cx="452" cy="318" r="4"/>
+      <circle cx="482" cy="306" r="3.4"/>
+      <circle cx="502" cy="332" r="4.2"/>
+      <circle cx="466" cy="344" r="3.6"/>
+      <circle cx="492" cy="356" r="3"/>
+      <circle cx="440" cy="336" r="2.8"/>
+    </g>
+    <g fill="#f5d49a" opacity=".85">
+      <circle cx="470" cy="298" r="2.6"/>
+      <circle cx="508" cy="318" r="2.4"/>
+      <circle cx="448" cy="330" r="2.2"/>
+    </g>
+  </g>
+
+  <g>
+    <path d="M462 372c18-12 44-10 58 6 10 12 6 28-10 34-20 7-42-2-50-16-5-9-3-18 2-24Z" fill="#e2663f"/>
+    <g fill="#f6a06a">
+      <ellipse cx="486" cy="382" rx="7" ry="4" transform="rotate(-20 486 382)"/>
+      <ellipse cx="504" cy="392" rx="6" ry="3.4" transform="rotate(16 504 392)"/>
+      <ellipse cx="478" cy="398" rx="6" ry="3.4" transform="rotate(10 478 398)"/>
+    </g>
+    <g fill="#8fbf5c">
+      <ellipse cx="498" cy="376" rx="6" ry="3" transform="rotate(-30 498 376)"/>
+      <ellipse cx="470" cy="390" rx="5" ry="2.6" transform="rotate(20 470 390)"/>
+    </g>
+    <g fill="#f7e6c8">
+      <circle cx="492" cy="404" r="2.2"/>
+      <circle cx="510" cy="384" r="2"/>
+    </g>
+  </g>
+
+  <g fill="#cfe3b2" stroke="#8db86a" stroke-width="2.2">
+    <circle cx="352" cy="392" r="18"/>
+    <circle cx="384" cy="404" r="15"/>
+  </g>
+  <g fill="#eef6e0" opacity=".85">
+    <circle cx="352" cy="392" r="8"/>
+    <circle cx="384" cy="404" r="7"/>
+  </g>
+
+  <g>
+    <path d="M320 268c12-10 28-10 38-2 6 6 2 14-8 15-12 1-26-4-32-9-2-1 0-3 2-4Z" fill="#7fa64f"/>
+    <path d="M330 274c6-2 12-2 18 0" stroke="#4f7f35" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <g fill="#e0a03a" opacity=".55">
+    <circle cx="268" cy="300" r="3"/>
+    <circle cx="540" cy="404" r="3.4"/>
+    <circle cx="300" cy="418" r="2.6"/>
+  </g>
+</svg>

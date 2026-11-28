@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="80 60 640 480" width="800" height="600" role="img" aria-label="Ilustrasi croissant butter">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2=".35" y2="1">
+      <stop offset="0" stop-color="#fdf7ee"/>
+      <stop offset="1" stop-color="#efdfc9"/>
+    </linearGradient>
+    <linearGradient id="plate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffdf9"/>
+      <stop offset="1" stop-color="#f0e4d4"/>
+    </linearGradient>
+    <linearGradient id="crust" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f2c274"/>
+      <stop offset=".55" stop-color="#d9963c"/>
+      <stop offset="1" stop-color="#b5711f"/>
+    </linearGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="654" cy="130" r="128" fill="#e8c9a4" opacity=".5"/>
+  <circle cx="138" cy="470" r="150" fill="#e7d4bb" opacity=".5"/>
+
+  <ellipse cx="400" cy="400" rx="240" ry="130" fill="#a8764c" opacity=".2" filter="url(#soft)"/>
+  <ellipse cx="400" cy="370" rx="238" ry="128" fill="url(#plate)"/>
+  <ellipse cx="400" cy="370" rx="238" ry="128" fill="none" stroke="#e9dbc9" stroke-width="3"/>
+  <ellipse cx="400" cy="370" rx="186" ry="94" fill="#f8f0e4"/>
+
+  <g transform="translate(0 -18)">
+    <ellipse cx="400" cy="372" rx="176" ry="58" fill="#a8764c" opacity=".22" filter="url(#soft)"/>
+    <path d="M232 366c6-62 58-112 168-112s162 50 168 112c2 26-14 40-36 30-24-11-38-34-64-42-28-9-46 10-68 10s-40-19-68-10c-26 8-40 31-64 42-22 10-38-4-36-30Z" fill="url(#crust)"/>
+    <path d="M232 366c6-62 58-112 168-112s162 50 168 112c2 26-14 40-36 30-24-11-38-34-64-42-28-9-46 10-68 10s-40-19-68-10c-26 8-40 31-64 42-22 10-38-4-36-30Z" fill="none" stroke="#a9691c" stroke-width="2.4" opacity=".55"/>
+    <g fill="none" stroke="#b0701f" stroke-width="3" stroke-linecap="round" opacity=".5">
+      <path d="M300 300c-6 26-2 48 12 62"/>
+      <path d="M352 272c-6 32-2 58 12 74"/>
+      <path d="M400 262v78"/>
+      <path d="M448 272c6 32 2 58-12 74"/>
+      <path d="M500 300c6 26 2 48-12 62"/>
+    </g>
+    <g fill="none" stroke="#f7dcab" stroke-width="4" stroke-linecap="round" opacity=".65">
+      <path d="M268 336c14-22 34-36 58-44"/>
+      <path d="M474 292c24 8 44 22 58 44"/>
+      <path d="M400 272c14 4 24 12 30 22"/>
+    </g>
+    <g fill="#c98a4a" opacity=".55">
+      <circle cx="330" cy="382" r="3"/>
+      <circle cx="470" cy="386" r="2.6"/>
+      <circle cx="416" cy="396" r="2.4"/>
+    </g>
+  </g>
+
+  <g fill="#c98a4a" opacity=".5">
+    <circle cx="300" cy="446" r="2.6"/>
+    <circle cx="512" cy="440" r="2.4"/>
+    <circle cx="236" cy="392" r="2.2"/>
+  </g>
+</svg>

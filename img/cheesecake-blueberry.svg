@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="80 60 640 480" width="800" height="600" role="img" aria-label="Ilustrasi cheesecake blueberry">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2=".35" y2="1">
+      <stop offset="0" stop-color="#fdf7ee"/>
+      <stop offset="1" stop-color="#eee0d4"/>
+    </linearGradient>
+    <linearGradient id="plate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffdf9"/>
+      <stop offset="1" stop-color="#f0e4d4"/>
+    </linearGradient>
+    <linearGradient id="cheese" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fdf3dd"/>
+      <stop offset="1" stop-color="#eedcbb"/>
+    </linearGradient>
+    <linearGradient id="berry" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7c5aa5"/>
+      <stop offset="1" stop-color="#4a2f6b"/>
+    </linearGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="654" cy="132" r="128" fill="#dcd0e2" opacity=".5"/>
+  <circle cx="138" cy="470" r="150" fill="#e7d4bb" opacity=".5"/>
+
+  <ellipse cx="400" cy="386" rx="242" ry="136" fill="#a8764c" opacity=".2" filter="url(#soft)"/>
+  <ellipse cx="400" cy="352" rx="240" ry="136" fill="url(#plate)"/>
+  <ellipse cx="400" cy="352" rx="240" ry="136" fill="none" stroke="#e9dbc9" stroke-width="3"/>
+  <ellipse cx="400" cy="352" rx="188" ry="100" fill="#f8f0e4"/>
+
+  <g>
+    <path d="M318 268 L522 268 L470 420 Q466 434 452 434 L392 434 Q378 434 374 420 Z" fill="#e6d0a8"/>
+    <path d="M318 252 L522 252 L470 404 Q466 418 452 418 L392 418 Q378 418 374 404 Z" fill="url(#cheese)"/>
+    <path d="M318 252 L522 252 L470 404 Q466 418 452 418 L392 418 Q378 418 374 404 Z" fill="none" stroke="#e2cca4" stroke-width="2"/>
+    <path d="M318 252 L522 252 L470 404 Q466 418 452 418 L392 418 Q378 418 374 404 Z" fill="#c9a06a" opacity=".18"/>
+  </g>
+
+  <path d="M330 262 L510 262 L472 372 Q468 386 454 386 L398 386 Q384 386 380 372 Z" fill="#f9efd8"/>
+  <path d="M330 262 L510 262 L492 316 Q478 330 456 326 Q438 322 424 334 Q408 348 388 340 Q368 332 352 344 Q340 352 332 344 Z" fill="url(#berry)"/>
+  <path d="M330 262 L510 262 L492 316 Q478 330 456 326 Q438 322 424 334 Q408 348 388 340 Q368 332 352 344 Q340 352 332 344 Z" fill="none" stroke="#3f2659" stroke-width="2" opacity=".5"/>
+
+  <g>
+    <circle cx="372" cy="286" r="15" fill="#54336f"/>
+    <circle cx="416" cy="278" r="13" fill="#6a4787"/>
+    <circle cx="462" cy="290" r="16" fill="#4a2c66"/>
+    <circle cx="396" cy="310" r="12" fill="#5f3d7c"/>
+    <circle cx="444" cy="314" r="13" fill="#4a2c66"/>
+    <circle cx="356" cy="312" r="11" fill="#6a4787"/>
+    <g fill="#a487c4" opacity=".7">
+      <circle cx="368" cy="281" r="4"/>
+      <circle cx="458" cy="285" r="4.4"/>
+      <circle cx="392" cy="306" r="3.2"/>
+      <circle cx="440" cy="309" r="3.4"/>
+    </g>
+  </g>
+
+  <g fill="#3f2659" opacity=".55">
+    <circle cx="480" cy="338" r="4"/>
+    <circle cx="352" cy="332" r="3.4"/>
+  </g>
+
+  <g stroke="#d9b47c" stroke-width="2.4" stroke-linecap="round" opacity=".8">
+    <path d="M340 400h18"/>
+    <path d="M372 406h16"/>
+    <path d="M418 404h18"/>
+    <path d="M448 398h14"/>
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Gambar menu tidak tersedia">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2=".35" y2="1">
+      <stop offset="0" stop-color="#fdf7ee"/>
+      <stop offset="1" stop-color="#efdfc9"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="654" cy="132" r="128" fill="#e8c9a4" opacity=".45"/>
+  <circle cx="138" cy="468" r="148" fill="#e7d4bb" opacity=".45"/>
+  <g fill="none" stroke="#c9ab8b" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M330 250h140v90a70 70 0 0 1-70 70 70 70 0 0 1-70-70Z"/>
+    <path d="M470 272h22a34 34 0 0 1 0 68h-22"/>
+    <path d="M330 450h170"/>
+  </g>
+  <path d="M372 214c0-18 18-20 18-38M414 214c0-18 18-20 18-38" fill="none" stroke="#c9ab8b" stroke-width="12" stroke-linecap="round"/>
+</svg>

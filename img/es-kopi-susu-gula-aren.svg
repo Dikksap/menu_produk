@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="80 60 640 480" width="800" height="600" role="img" aria-label="Ilustrasi es kopi susu gula aren">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2=".35" y2="1">
+      <stop offset="0" stop-color="#fdf7ee"/>
+      <stop offset="1" stop-color="#efdfc9"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity=".8"/>
+      <stop offset=".3" stop-color="#fff" stop-opacity=".16"/>
+      <stop offset=".72" stop-color="#fff" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".12"/>
+    </linearGradient>
+    <linearGradient id="coffee" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a4632f"/>
+      <stop offset=".55" stop-color="#6f3a17"/>
+      <stop offset="1" stop-color="#3f1f0c"/>
+    </linearGradient>
+    <linearGradient id="milk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8e6c9"/>
+      <stop offset="1" stop-color="#dfba8d"/>
+    </linearGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <clipPath id="cup">
+      <path d="M336 196 L356 476 Q358 496 378 496 L422 496 Q442 496 444 476 L464 196 Z"/>
+    </clipPath>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="662" cy="128" r="128" fill="#e8c9a4" opacity=".5"/>
+  <circle cx="132" cy="468" r="148" fill="#e7d4bb" opacity=".55"/>
+  <circle cx="400" cy="300" r="210" fill="#fff" opacity=".28"/>
+
+  <ellipse cx="400" cy="516" rx="146" ry="20" fill="#a8764c" opacity=".22" filter="url(#soft)"/>
+
+  <g clip-path="url(#cup)">
+    <rect x="320" y="240" width="160" height="280" fill="url(#milk)"/>
+    <rect x="320" y="352" width="160" height="168" fill="url(#coffee)"/>
+    <ellipse cx="400" cy="352" rx="70" ry="14" fill="#b57a45" opacity=".55"/>
+    <ellipse cx="400" cy="240" rx="58" ry="12" fill="#f5e0c0"/>
+    <path d="M356 470c14-26 34-30 46-16s26 16 42-8" fill="none" stroke="#2f1607" stroke-width="7" stroke-linecap="round" opacity=".45"/>
+    <g fill="#fff" opacity=".42">
+      <rect x="352" y="292" width="44" height="44" rx="9" transform="rotate(-14 374 314)"/>
+      <rect x="404" y="330" width="40" height="40" rx="8" transform="rotate(18 424 350)"/>
+      <rect x="362" y="384" width="38" height="38" rx="8" transform="rotate(8 381 403)"/>
+    </g>
+    <g fill="#fff" opacity=".22">
+      <rect x="352" y="292" width="44" height="12" rx="6" transform="rotate(-14 374 298)"/>
+      <rect x="404" y="330" width="40" height="11" rx="6" transform="rotate(18 424 335)"/>
+    </g>
+    <rect x="320" y="240" width="160" height="280" fill="url(#glass)"/>
+  </g>
+
+  <path d="M336 196 L356 476 Q358 496 378 496 L422 496 Q442 496 444 476 L464 196" fill="none" stroke="#fff" stroke-opacity=".9" stroke-width="4"/>
+  <ellipse cx="400" cy="196" rx="64" ry="15" fill="#fdf6ea"/>
+  <ellipse cx="400" cy="196" rx="64" ry="15" fill="none" stroke="#e8d5bd" stroke-width="4"/>
+  <ellipse cx="400" cy="199" rx="54" ry="10" fill="#f3e0c6"/>
+
+  <g>
+    <rect x="436" y="120" width="14" height="230" rx="7" fill="#c2562c" transform="rotate(9 443 235)"/>
+    <rect x="436" y="120" width="6" height="230" rx="3" fill="#e07a4f" opacity=".7" transform="rotate(9 443 235)"/>
+  </g>
+
+  <g fill="#5a3217">
+    <ellipse cx="232" cy="440" rx="17" ry="12" transform="rotate(-24 232 440)"/>
+    <ellipse cx="272" cy="472" rx="15" ry="11" transform="rotate(16 272 472)"/>
+    <ellipse cx="566" cy="392" rx="16" ry="11" transform="rotate(28 566 392)"/>
+  </g>
+  <g fill="none" stroke="#2f1a0a" stroke-width="2.4" stroke-linecap="round" opacity=".7">
+    <path d="M224 434c6 4 10 8 16 10"/>
+    <path d="M264 466c5 3 9 6 15 7"/>
+    <path d="M558 386c6 3 10 7 16 9"/>
+  </g>
+
+  <g fill="#b98a5f" opacity=".35">
+    <circle cx="212" cy="232" r="5"/>
+    <circle cx="592" cy="248" r="4"/>
+    <circle cx="620" cy="470" r="6"/>
+    <circle cx="180" cy="330" r="4"/>
+  </g>
+</svg>

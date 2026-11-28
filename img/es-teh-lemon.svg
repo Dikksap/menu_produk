@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="80 60 640 480" width="800" height="600" role="img" aria-label="Ilustrasi es teh lemon">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2=".35" y2="1">
+      <stop offset="0" stop-color="#fdf7ee"/>
+      <stop offset="1" stop-color="#eee1c8"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity=".8"/>
+      <stop offset=".3" stop-color="#fff" stop-opacity=".16"/>
+      <stop offset=".72" stop-color="#fff" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".12"/>
+    </linearGradient>
+    <linearGradient id="tea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f4c063"/>
+      <stop offset=".55" stop-color="#e09a33"/>
+      <stop offset="1" stop-color="#b96f19"/>
+    </linearGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <clipPath id="cup">
+      <path d="M336 196 L356 476 Q358 496 378 496 L422 496 Q442 496 444 476 L464 196 Z"/>
+    </clipPath>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="654" cy="132" r="128" fill="#e8d8a4" opacity=".55"/>
+  <circle cx="136" cy="468" r="148" fill="#e7d4bb" opacity=".5"/>
+  <circle cx="400" cy="300" r="210" fill="#fff" opacity=".28"/>
+
+  <ellipse cx="400" cy="516" rx="146" ry="20" fill="#8f7a4a" opacity=".2" filter="url(#soft)"/>
+
+  <g clip-path="url(#cup)">
+    <rect x="320" y="240" width="160" height="280" fill="url(#tea)"/>
+    <ellipse cx="400" cy="240" rx="58" ry="12" fill="#f6cd7e"/>
+    <g fill="#fff" opacity=".4">
+      <rect x="350" y="286" width="44" height="44" rx="9" transform="rotate(-14 372 308)"/>
+      <rect x="402" y="330" width="40" height="40" rx="8" transform="rotate(18 422 350)"/>
+      <rect x="358" y="386" width="38" height="38" rx="8" transform="rotate(8 377 405)"/>
+    </g>
+    <g fill="#fff" opacity=".2">
+      <rect x="350" y="286" width="44" height="12" rx="6" transform="rotate(-14 372 292)"/>
+      <rect x="402" y="330" width="40" height="11" rx="6" transform="rotate(18 422 335)"/>
+    </g>
+    <rect x="320" y="240" width="160" height="280" fill="url(#glass)"/>
+  </g>
+
+  <path d="M336 196 L356 476 Q358 496 378 496 L422 496 Q442 496 444 476 L464 196" fill="none" stroke="#fff" stroke-opacity=".9" stroke-width="4"/>
+  <ellipse cx="400" cy="196" rx="64" ry="15" fill="#fdf6ea"/>
+  <ellipse cx="400" cy="196" rx="64" ry="15" fill="none" stroke="#e8d5bd" stroke-width="4"/>
+  <ellipse cx="400" cy="199" rx="54" ry="10" fill="#f6d79a"/>
+
+  <g>
+    <rect x="436" y="118" width="14" height="230" rx="7" fill="#3f8f79" transform="rotate(9 443 233)"/>
+    <rect x="436" y="118" width="6" height="230" rx="3" fill="#63b39b" opacity=".8" transform="rotate(9 443 233)"/>
+  </g>
+
+  <g transform="translate(438 300) rotate(16)">
+    <circle r="40" fill="#f2c744"/>
+    <circle r="34" fill="#fbe08a"/>
+    <g stroke="#f2c744" stroke-width="3">
+      <path d="M0-34V34M-34 0H34M-24-24 24 24M-24 24 24-24"/>
+    </g>
+    <circle r="5" fill="#f7d264"/>
+  </g>
+
+  <g>
+    <path d="M318 268c-26-6-42-26-38-48 24 0 42 16 46 38 1 4 0 8-8 10Z" fill="#5e8f3c"/>
+    <path d="M348 250c-20 2-38-10-42-30 20-6 40 6 46 24 1 2 1 4-4 6Z" fill="#77a94f"/>
+    <path d="M330 262c-4-16-4-30 0-42" stroke="#3f6b28" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <g fill="#f2c744" opacity=".5">
+    <circle cx="584" cy="424" r="4.4"/>
+    <circle cx="560" cy="452" r="3.6"/>
+  </g>
+</svg>
